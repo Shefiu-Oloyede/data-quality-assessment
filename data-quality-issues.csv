@@ -1,0 +1,11 @@
+Dataset,Issue_Type,Issue_Count,Severity,Recommendation
+Customer Data,Missing Values,12,High,Add validation
+Customer Data,Duplicates,5,High,Implement deduplication
+Customer Data,Invalid Formats,3,Medium,Standardize format
+Customer Data,Inconsistent Formatting,8,Medium,Create standard
+Customer Data,Invalid Values,2,High,Add range validation
+Inventory Data,Missing Values,4,Medium,Add requirements
+Inventory Data,Format Errors,7,Medium,Validate inputs
+Inventory Data,Invalid Values,1,High,Add constraints
+Inventory Data,Inconsistency,3,Low,Standardize
+Inventory Data,Format Issues,15,High,Establish standards
